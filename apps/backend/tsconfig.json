@@ -1,0 +1,22 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": ".",
+    "baseUrl": ".",
+    "paths": {
+      "@vendedor/types": ["../../packages/types/src"],
+      "@vendedor/database": ["../../packages/database/src"],
+      "@vendedor/ai": ["../../packages/ai/src"],
+      "@vendedor/utils": ["../../packages/utils/src"]
+    }
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules", "dist"],
+  "references": [
+    { "path": "../../packages/types" },
+    { "path": "../../packages/database" },
+    { "path": "../../packages/ai" },
+    { "path": "../../packages/utils" }
+  ]
+}

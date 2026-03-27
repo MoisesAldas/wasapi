@@ -1,0 +1,17 @@
+{
+  "name": "botwapi",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Vendedor IA SaaS - WhatsApp + Baileys",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r --parallel typecheck",
+    "lint": "pnpm -r --parallel lint"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .apple-glow {
+    box-shadow: 0 0 20px rgba(137, 206, 255, 0.4), 0 0 40px rgba(208, 188, 255, 0.2);
+  }
+
+  .obsidian-glass {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+body {
+  background-color: #000000;
+  color: #e5e2e1;
+}

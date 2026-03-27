@@ -1,0 +1,43 @@
+{
+  "name": "@vendedor/backend",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env server.ts",
+    "build": "tsc",
+    "start": "node --env-file=.env dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts",
+    "db:seed": "tsx --env-file=.env ../../packages/database/scripts/seed-database.ts"
+  },
+  "dependencies": {
+    "@clerk/express": "^1.0.0",
+    "@vendedor/ai": "workspace:*",
+    "@vendedor/database": "workspace:*",
+    "@vendedor/types": "workspace:*",
+    "@vendedor/utils": "workspace:*",
+    "baileys": "7.0.0-rc.9",
+    "bullmq": "^5.34.0",
+    "cors": "^2.8.5",
+    "drizzle-orm": "^0.38.0",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "ioredis": "^5.10.1",
+    "jsonwebtoken": "^9.0.2",
+    "jwks-rsa": "^3.1.0",
+    "postgres": "^3.4.5",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
